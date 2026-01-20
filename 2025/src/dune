@@ -1,2 +1,2 @@
 (executables
-	(names day1 day1_part2))
+ (names day1 day1_part2 day2 day2_part2))
