@@ -18,6 +18,16 @@ run_day1_part2: _build/day1_part2
 
 day1_part2: _build/day1_part2
 
+run_day2: _build/day2
+	_build/day2
+
+day2: _build/day2
+
+run_day2_part2: _build/day2_part2
+	_build/day2_part2
+
+day2_part2: _build/day2_part2
+
 .PHONY: day1 run_day1
 
 
