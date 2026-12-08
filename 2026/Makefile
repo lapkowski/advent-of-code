@@ -38,7 +38,17 @@ run_day3_part2: _build/day3_part2
 
 day3_part2: _build/day3_part2
 
-.PHONY: clean all day1 run_day1 day1_part2 run_day1_part2 day2 run_day2 day2_part2 run_day2_part2 day3 run_day3 day3_part2 run_day3_part2
+run_day4: _build/day4
+	_build/day4
+
+day4: _build/day4
+
+run_day4_part2: _build/day4_part2
+	_build/day4_part2
+
+day4_part2: _build/day4_part2
+
+.PHONY: clean all day1 run_day1 day1_part2 run_day1_part2 day2 run_day2 day2_part2 run_day2_part2 day3 run_day3 day3_part2 run_day3_part2 day4 run_day4 day4_part2 run_day4_part2
 
 clean:
 	rm -rf _build
